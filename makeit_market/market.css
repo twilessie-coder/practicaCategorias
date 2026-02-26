@@ -1,0 +1,519 @@
+body{
+    background-color: #f1f1f1;
+    height: 100vh;
+    
+    align-items: center; 
+    justify-content: center;
+
+    
+
+ }
+
+ body h4{
+    color: #fbc02d;
+ }
+
+.login-card{ 
+    margin-top: 100px;
+    margin-left: 70px;
+    margin-bottom: 70px;
+    padding: 100px 40px 100px 40px;
+    background: white; 
+    padding: 40px;
+    border-radius: 20px; 
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1); 
+    width: 500px; 
+    max-width: 700px; 
+}
+.form-control { 
+    background-color: #e9ecef; 
+    border: none; 
+    border-radius: 12px; 
+    padding: 12px; 
+}
+.btn-dark { 
+    border-radius: 30px; 
+    padding: 10px; 
+    background-color: #14857e; 
+} 
+
+
+
+/*main*/
+.main{
+    margin: 0;
+    padding: 0;
+    display: block;
+
+
+}
+
+section{
+    
+    
+     height: 800px;
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0)), 
+    url('imgmarket/Industria.png');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+
+}
+#admi{
+    margin: 20px;
+    box-shadow: 0 3px #000;
+}
+
+
+/*Formulario*/
+#CAT{
+    font-weight: 600;
+    color: #333;
+   
+    
+    } 
+
+#SEL{
+    
+    background-color:#f7f3f3;
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+
+     max-width: 800px;
+    margin:  auto;
+    padding: 15px;
+            
+}
+
+
+.card-form{
+
+           margin-left: 100px;
+             background-color:#DEDEDE;
+            border: none;
+            border-radius: 20px;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+            width: 800px;
+            margin: 50px auto;
+            padding: 30px;
+            
+        }
+        .card-form .form-control {
+            background: rgba(255,255,255,0.9);
+            border: 1px solid rgba(0,0,0,0.1);
+            border-radius: 10px;
+            padding: 12px;
+            font-size: 16px;
+        }
+        .card-form .form-control:focus {
+            background: white;
+            border-color: #0d6efd;
+            box-shadow: 0 0 0 0.2rem rgba(13,110,253,0.25);
+        }
+        .card-form .form-label {
+            font-weight: 600;
+            color: #333;
+        }
+        .card-form .btn {
+            border-radius: 25px;
+            padding: 10px 30px;
+            font-weight: 600;
+        }
+        .btn-outline-warning {
+            color: #ffc107;
+            border-color: #ffc107;
+        }
+        .btn-outline-warning:hover {
+            background-color: #ffc107;
+            color: #000;
+        }
+        .image-upload {
+            border-radius: 10px;
+            height: 100px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(13,110,253,0.05);
+            color: #0d6efd;
+            font-weight: 600;
+        }
+        .image-upload:hover {
+            background: rgba(13,110,253,0.1);
+        }
+        h2 {
+            color: #333;
+            text-align: center;
+            margin-bottom: 30px;
+            font-weight: 700;
+        }
+
+        .card-form {
+            background-color: #ffffff;
+            border-radius: 20px;
+            padding: 30px;
+            max-width: 650px;
+            margin: auto;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        .card-form h2 {
+            color: #fbc02d;
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .form-control, .form-select {
+            border-radius: 15px;
+        }
+
+        .image-box {
+            width: 100px;
+            height: 120px;
+            border: 2px solid #ccc;
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+            color: #999;
+        }
+
+        .btn-yellow {
+            background-color: #fbc02d;
+            color: #ffffff;
+            border-radius: 20px;
+            padding: 8px 25px;
+            border: none;
+            font-weight: 500;
+        }
+
+        .btn-yellow:hover {
+            background-color: #f9a825;
+        }
+
+        footer {
+            background-color: #0f766c;
+            text-align: center;
+            padding: 15px;
+            font-size: 0.9rem;
+            color: #ffff;
+        }
+
+
+
+
+ 
+
+
+
+
+/*DASHBOARD*/
+
+.barra{
+background: #078e97;
+padding-top: 15px;
+padding-bottom: 15px;
+margin: 0;
+}
+
+
+.barra-lateral{
+
+    background: #000000;
+    color: #f1f1f1;
+    min-width: 250px;
+    min-height: 100vh;
+    padding: 0;
+    
+}
+
+.barra-lateral .menu  a{
+    color: #f1f1f1;
+    display: block;
+    padding: 20px;
+    font-family: roboto, sans-serif;
+    font-weight: 600;
+    border-bottom: solid rgb(12, 96, 99);
+    text-decoration: none;
+}
+.barra-lateral .menu  a:hover{
+background-color: #094044;}
+
+.barra-lateral .menu{
+    border-top: 5px white solid;
+}
+.barra-lateral .menu  a i {
+    margin-right: 20px;
+}
+
+.dropdown-menu{
+    margin: 17px;
+    background: #262a34;
+    color: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 570);
+}
+
+.menuperfil{
+    color: white;
+    
+}
+.menuperfil:focus{
+    background: #078e97;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 568);
+}
+.cerrar:hover{
+    background-color: brown;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 568);
+}
+.person-circle{
+    font-size: 26px;
+}
+.mein{
+    padding-left: 40px;
+    padding-right: 40px;
+
+}
+.mein column{
+    padding-left: 40px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*REGISTRO*/
+
+.formulario{
+    margin-bottom: 60px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.formulario_grupo-input{
+
+    position: relative;
+}
+
+
+.formulario_input-error{
+
+    font-family: 12px;
+    margin-bottom: 0;
+    display: none;
+
+}
+
+
+.formulario_input-error-activo {
+	display: block;
+}
+
+.formulario_validacion-estado{
+position: absolute;
+right: 10px;
+top:17px;
+bottom: 13px;
+z-index: 100;
+font-size: 10px;
+opacity: 0;
+
+}
+
+.formulario_checkbox {
+    margin-right: 10px;
+}
+
+.formulario_grupo-terminos,
+
+.formulario_mensaje,
+.formulario_grupo-btn-enviar{
+    grid-column: span 2;
+}
+
+.formulario_mensaje{
+    line-height: 45px;
+    height: 45px;
+    background: rgb(245, 197, 197);
+    padding:0 15px;
+    border-radius: 10px;
+    display:none;
+    text-align: center;
+}
+
+
+.formulario_mensaje-activo{
+   display:block;
+}
+
+.formulario_mensaje p{
+    margin: 0;
+}
+
+.formulario_grupo-btn-enviar{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.formulario_btn{
+    height: 45px;
+    line-height: 45px;
+    width: 30%;
+    background-color:  #14857e;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: .1s, ease all;    
+    border: none;
+}
+
+
+.formulario_btn:hover{
+    background-color: rgb(84, 195, 189);
+    box-shadow: 3px 0 30px rgb(3, 116, 106);
+    color: white;
+}
+
+.formulario_mensaje-exito{
+    font-size: 14px;
+    color: green;
+    display: none;
+
+}
+
+.formulario_mensaje-exito-activo{
+    display: block;
+    
+}
+
+/*Estilos  para la validación*/
+
+.formulario_grupo-correcto .formulario_validacion-estado{
+    color:green;
+    opacity:1;
+
+}
+.formulario_grupo-incorrecto .formulario_label{
+    color:rgb(249, 100, 100);
+
+}
+
+.formulario_grupo-incorrecto .formulario_validacion-estado{
+    color:rgb(249, 100, 100);
+    opacity: 1;
+    
+}
+
+.formulario_grupo-incorrecto .formulario_input{
+  border: 2px solid rgb(249, 100, 100);
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*mediaquierys*/
+
+@media screen and (max-width:1300px) {
+    .barra-lateral{
+        min-width: auto;
+    }
+    .barra-lateral .menu a span{
+        display: none;
+    }
+    .barra-lateral .menu a i span{
+        margin: 0;
+    }
+    .barra{
+        min-width: auto;
+    }
+    
+    .dropdown-menu{
+        margin: 20px, -79px, 0;
+    }
+}
+@media screen and (max-width:575px) {
+    .barra-lateral{
+        min-height: auto;
+    }
+    .barra-lateral .menu a{
+        display: inline-block;
+        border-bottom: none;
+    }
+        
+        .dropdown-menu{
+            width: 100%;
+        }
+    .body{
+        background: #DEDEDE;
+        font-size: 16px;
+        overflow: visible;
+    }
+}
+.menu{
+    border-top: 5px #ffff solid;
+}
+
+
+
+
+
+
+
+
+
+
+
+@media screen and (max-width:800px){
+    .formulario{
+        grid-template-columns: 1fr;
+
+    }
+    
+.formulario_grupo-termino,
+
+.formulario_mensaje,
+.formulario_grupo-btn-enviar{
+    grid-column: 1;
+}
+
+.formulario_btn{
+    width: 100%;
+}
+} 
